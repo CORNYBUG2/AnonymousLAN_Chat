@@ -1,0 +1,16 @@
+#name-from{
+    height: 100vh;
+}
+
+.chat-room{
+    background-image: url("chatbg.jpg");
+}
+
+.bg-image {
+    background-image: url('realbg.png');  /* Replace with your image path */
+    background-size: cover;  /* Optional: Adjust image size as needed */
+    background-position: center;  /* Optional: Adjust image position as needed */
+    height: 100vh;  /* Set the height to cover the viewport */
+}
+
+
